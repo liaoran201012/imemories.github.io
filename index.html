@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LuluTox - Detox Tea</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+  body { background: #2b2b2b; }
+
+  .promo-bar {
+    background: #0a1f3c;
+    color: #fff;
+    text-align: center;
+    padding: 14px;
+    font-size: 17px;
+  }
+  .promo-bar b { color: #fff; }
+
+  header {
+    background: #f0f0f0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 40px;
+  }
+  .logo { font-size: 32px; font-weight: 800; color: #1a1a1a; letter-spacing: 1px; }
+  .logo span { color: #2e7d32; }
+  nav { display: flex; align-items: center; gap: 34px; }
+  nav a { text-decoration: none; color: #1a1a1a; font-size: 17px; font-weight: 500; }
+  .order-btn {
+    background: #2e7d32;
+    color: #fff !important;
+    padding: 12px 26px;
+    border-radius: 24px;
+    font-weight: 600;
+  }
+
+  .hero {
+    position: relative;
+    min-height: 760px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 70px;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: "";
+    position: absolute;
+    inset: -30px;
+    background: url('https://raw.githubusercontent.com/liaoran201012/iMemories-lp/refs/heads/main/6396A7CEF8023110D238BE44701CA75A.jpg') center/cover no-repeat;
+    filter: blur(12px) brightness(0.85);
+    z-index: 0;
+  }
+  .discount-card { position: relative; z-index: 1; }
+
+  .discount-card {
+    background: rgba(245,245,245,0.95);
+    width: 480px;
+    max-width: 92%;
+    border-radius: 6px;
+    text-align: center;
+    padding-bottom: 36px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+  }
+  .card-banner {
+    background: #4a0d2e;
+    color: #c98aa8;
+    font-weight: 800;
+    font-size: 22px;
+    letter-spacing: 1px;
+    padding: 16px;
+  }
+  .discount-label { color: #1a1a1a; font-weight: 800; font-size: 26px; margin-top: 26px; letter-spacing: 2px; }
+  .discount-num { font-size: 130px; font-weight: 800; color: #111; line-height: 1; margin: 6px 0; }
+  .only-price { color: #b71c1c; font-weight: 800; font-size: 24px; margin-top: 10px; }
+  .retail { color: #777; font-size: 18px; margin-top: 6px; }
+  .retail s { color: #999; }
+  .order-now {
+    display: inline-block;
+    background: #176022;
+    color: #fff;
+    font-size: 24px;
+    font-weight: 700;
+    padding: 18px 80px;
+    border-radius: 6px;
+    margin-top: 26px;
+    text-decoration: none;
+  }
+
+  /* Cookie Notice */
+  .cookie-overlay {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+    z-index: 1000;
+    padding: 0 16px 20px;
+  }
+  .cookie-box {
+    background: #fdfdf5;
+    width: 1020px;
+    max-width: 94%;
+    border-radius: 10px;
+    padding: 32px 48px 40px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 -4px 30px rgba(0,0,0,0.25);
+  }
+  .cookie-close {
+    position: absolute;
+    top: 22px;
+    right: 34px;
+    color: #4a4af0;
+    font-size: 19px;
+    cursor: pointer;
+    background: none;
+    border: none;
+  }
+  .cookie-title { font-size: 34px; font-weight: 800; color: #111; margin-bottom: 22px; }
+  .cookie-text { font-size: 19px; color: #222; line-height: 1.5; max-width: 920px; margin: 0 auto; }
+  .cookie-text a { color: #6a3fb5; text-decoration: none; font-weight: 600; }
+  .accept-btn {
+    display: inline-block;
+    background: #1ca83c;
+    color: #fff;
+    font-size: 19px;
+    font-weight: 700;
+    padding: 16px 40px;
+    border-radius: 8px;
+    margin-top: 34px;
+    text-decoration: none;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+  <div class="promo-bar">🏷️ Limited Time Promo: <b>70% Off Detox Tea</b></div>
+
+  <header>
+    <div class="logo">LuluT<span>●</span>x</div>
+    <nav>
+      <a href="#">Contact Us</a>
+      <a href="#">FAQ</a>
+      <a href="#">Track My Order</a>
+      <a href="#" class="order-btn">Order Now</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="discount-card">
+      <div class="card-banner">LAST DAY TO GRAB THIS!</div>
+      <div class="discount-label">DISCOUNT</div>
+      <div class="discount-num">70%</div>
+      <div class="only-price">ONLY $25.95</div>
+      <div class="retail">Retail price <s>$85.90</s></div>
+      <a href="#" class="order-now">ORDER NOW!</a>
+    </div>
+  </section>
+
+  <div class="cookie-overlay" id="cookieOverlay">
+    <div class="cookie-box">
+      <button class="cookie-close" onclick="document.getElementById('cookieOverlay').style.display='none'">Close</button>
+      <div class="cookie-title">Cookie Notice</div>
+      <p class="cookie-text">
+        This website uses cookies to personalize content and ads, provide social media features, and analyze our traffic. By
+        clicking Accept, you agree to the use of cookies. For more information, visit our <a href="#">Cookie Policy</a>
+      </p>
+      <a class="accept-btn" href="https://www.imemories.com/google?tw_source=google&tw_adid=568018478797&gadid=568018478797&utm_term=imemories&utm_campaign=1626129277&utm_source=google&utm_medium=paid&utm_content=67399904332&hsa_acc=2390760382&hsa_cam=1626129277&hsa_grp=67399904332&hsa_ad=568018478797&hsa_src=g&hsa_tgt=kwd-2075704571&hsa_kw=imemories&hsa_mt=b&hsa_net=adwords&hsa_ver=3&gad_source=1&gad_campaignid=1626129277&gbraid=0AAAAAD9jj87waC5K-art8x1wVlC4NK5UX&gclid=Cj0KCQjwlqTRBhCBARIsANrkrxgwiP5NDkn68dScD8heB9Ib6Cgy0p-QT9-v-9MMUvdFvz0mGbInnTkaAjX2EALw_wcB">Accept and Continue</a>
+    </div>
+  </div>
+
+</body>
+</html>
